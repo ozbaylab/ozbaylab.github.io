@@ -1,31 +1,176 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SOLUKA</title>
-<meta name="description" content="SOLUKA sigara bırakma uygulaması.">
-<style>
-:root{color-scheme:light dark;--zemin:#f4f8f8;--kart:#fff;--yazi:#0a2a30;--soluk:#4a666b;--cizgi:#d5e2e3;--vurgu:#0b6b75}
-@media (prefers-color-scheme:dark){:root{--zemin:#07191d;--kart:#0e262b;--yazi:#e6f1f2;--soluk:#a3bcc0;--cizgi:#24434a;--vurgu:#6fd0d8}}
-*{box-sizing:border-box}body{margin:0;background:var(--zemin);color:var(--yazi);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
-main{max-width:720px;margin:0 auto;padding:24px 20px 56px}nav{display:flex;gap:20px;justify-content:space-between;max-width:720px;margin:0 auto;padding:16px 20px 0}
-h1{font-size:1.75rem;line-height:1.25;margin:.4em 0}h2{font-size:1.2rem;line-height:1.35;margin:2em 0 .4em}ul{padding-left:1.2em}li{margin:.35em 0}
-a{color:var(--vurgu)}nav a{padding:6px 0}code{font-size:.92em}.tablo{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--kart)}
-th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--cizgi)}th{color:var(--soluk);font-weight:600}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OzbayLab — SOLUKA</title>
+  <meta name="description" content="OzbayLab, günlük yaşamın gerçek ihtiyaçlarına odaklanan mobil uygulamalar geliştirir. SOLUKA: sigara bırakma takip uygulaması.">
+  <link rel="icon" type="image/svg+xml" href="img/ozbaylab-logo.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <input type="radio" name="lang" id="lang-tr" class="lang-input" checked>
+  <input type="radio" name="lang" id="lang-en" class="lang-input">
 
-<main>
-<h1>SOLUKA</h1>
-<p>Sigara bırakma takibi için Android uygulaması. Geliştirici: OzbayLab.</p>
-<p lang="en">An Android app for tracking your progress as you quit smoking. Developer: OzbayLab.</p>
-<ul>
-<li><a href="gizlilik.html">Gizlilik politikası</a></li>
-<li><a href="privacy.html" lang="en" hreflang="en">Privacy policy</a></li>
-<li>İletişim / Contact: <a href="mailto:ozbaylab@gmail.com">ozbaylab@gmail.com</a></li>
-</ul>
-</main>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./">
+          <img class="brand-logo" src="img/ozbaylab-logo.svg" alt="OzbayLab" width="34" height="34">
+          <span>OzbayLab</span>
+        </a>
+        <nav class="site-nav" aria-label="Ana gezinme">
+          <a href="#soluka">SOLUKA</a>
+          <a href="gizlilik.html" class="i18n-tr">Gizlilik</a>
+          <a href="privacy.html" class="i18n-en" lang="en" hreflang="en">Privacy</a>
+          <a href="#iletisim" class="i18n-tr">İletişim</a>
+          <a href="#iletisim" class="i18n-en" lang="en">Contact</a>
+          <div class="lang-switch" role="group" aria-label="Dil / Language">
+            <label class="lang-btn" for="lang-tr">TR</label>
+            <label class="lang-btn" for="lang-en">EN</label>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="studio-intro">
+        <p class="studio-eyebrow">OzbayLab</p>
+        <h1 class="studio-title i18n-tr">Günlük yaşam için sade mobil uygulamalar</h1>
+        <h1 class="studio-title i18n-en" lang="en">Simple mobile apps for everyday life</h1>
+        <p class="studio-lead i18n-tr">OzbayLab, günlük yaşamın gerçek ihtiyaçlarına odaklanan, sade ve özenle tasarlanmış mobil uygulamalar geliştirir.</p>
+        <p class="studio-lead i18n-en" lang="en">OzbayLab designs and builds simple, carefully crafted mobile apps focused on real everyday needs.</p>
+      </section>
+
+      <section id="soluka" class="app-showcase" aria-labelledby="soluka-heading">
+        <div class="app-header">
+          <img class="app-icon" src="img/soluka-icon.svg" alt="SOLUKA" width="84" height="84">
+          <div class="app-meta">
+            <div class="app-title-row">
+              <h2 id="soluka-heading" class="app-name">SOLUKA</h2>
+              <span class="status-pill i18n-tr"><span class="status-dot" aria-hidden="true"></span>Yakında Google Play'de</span>
+              <span class="status-pill i18n-en" lang="en"><span class="status-dot" aria-hidden="true"></span>Coming soon on Google Play</span>
+            </div>
+            <p class="app-tagline i18n-tr">Sigarayı birden bırakırken veya kademeli azaltırken süreni, birikimini ve alışkanlıklarını takip et.</p>
+            <p class="app-tagline i18n-en" lang="en">Track your smoke-free time, savings, and habits whether you quit all at once or cut down step by step.</p>
+            <div class="app-actions">
+              <a class="btn btn-sun i18n-tr" href="gizlilik.html">Gizlilik politikası</a>
+              <a class="btn btn-sun i18n-en" href="privacy.html" lang="en" hreflang="en">Privacy policy</a>
+              <a class="btn btn-ghost i18n-tr" href="#ekranlar">Ekran görüntüleri</a>
+              <a class="btn btn-ghost i18n-en" href="#ekranlar" lang="en">Screenshots</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="features-heading">
+        <div class="section-head">
+          <h2 id="features-heading" class="section-title i18n-tr">Neler sunar?</h2>
+          <h2 class="section-title i18n-en" lang="en">What it offers</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-badge i18n-tr">Takip</span>
+            <span class="feature-badge i18n-en" lang="en">Tracking</span>
+            <h3 class="i18n-tr">Sayaç ve kademeli azaltma</h3>
+            <h3 class="i18n-en" lang="en">Counter and gradual plan</h3>
+            <p class="i18n-tr">Sigarasız geçen süreni, içmediğin sigara sayısını ve cebinde kalan parayı gör; istersen günlük limitini adım adım düşür.</p>
+            <p class="i18n-en" lang="en">See your smoke-free time, cigarettes not smoked, and money kept; or lower your daily limit step by step.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge i18n-tr">Kriz Anı</span>
+            <span class="feature-badge i18n-en" lang="en">Craving Relief</span>
+            <h3 class="i18n-tr">Nefes egzersizi ve kısa oyunlar</h3>
+            <h3 class="i18n-en" lang="en">Breathing and quick puzzles</h3>
+            <p class="i18n-tr">İstek geldiğinde 15 dakika erteleme sayacını başlat, 60 saniyelik nefes egzersizi yap ya da kart ve ok bulmacalarıyla aklını oyala.</p>
+            <p class="i18n-en" lang="en">Start a 15-minute delay timer, follow a 60-second breathing exercise, or play card and arrow puzzles when a craving hits.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge i18n-tr">Motivasyon</span>
+            <span class="feature-badge i18n-en" lang="en">Motivation</span>
+            <h3 class="i18n-tr">Birikim hedefleri ve widget'lar</h3>
+            <h3 class="i18n-en" lang="en">Savings goals and widgets</h3>
+            <p class="i18n-tr">Cebinde kalan para için hedefler belirle, tetikleyicilerini not al ve ana ekran widget'larıyla ilerlemeni tek bakışta gör.</p>
+            <p class="i18n-en" lang="en">Set goals for the money you keep, note your triggers, and check your progress at a glance with home screen widgets.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge i18n-tr">Veri Kontrolü</span>
+            <span class="feature-badge i18n-en" lang="en">Your Data</span>
+            <h3 class="i18n-tr">Hesapsız kullanım ve isteğe bağlı yedek</h3>
+            <h3 class="i18n-en" lang="en">No account needed, optional backup</h3>
+            <p class="i18n-tr">Takip özellikleri çevrimdışı ve hesap açmadan çalışır. İstersen verilerini dosya olarak ya da kendi Google Drive'ında yedekle.</p>
+            <p class="i18n-en" lang="en">Tracking works offline without an account. Back up your data as a file or in your own Google Drive whenever you choose.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="ekranlar" class="section" aria-labelledby="screens-heading">
+        <div class="section-head">
+          <h2 id="screens-heading" class="section-title i18n-tr">Uygulamadan ekranlar</h2>
+          <h2 class="section-title i18n-en" lang="en">Inside the app</h2>
+        </div>
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <img src="img/ekran-ozet.jpg" alt="SOLUKA Özet ekranı: sigarasız süre sayacı ve birikim" width="585" height="1266" loading="lazy">
+            <figcaption class="i18n-tr">Özet ve sayaç</figcaption>
+            <figcaption class="i18n-en" lang="en">Summary and counter</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="img/ekran-kriz.jpg" alt="SOLUKA Kriz Anı ekranı: 15 dakika erteleme ve nefes egzersizi" width="585" height="1266" loading="lazy">
+            <figcaption class="i18n-tr">Kriz anı ve nefes</figcaption>
+            <figcaption class="i18n-en" lang="en">Craving relief and breathing</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="img/ekran-kumbara.jpg" alt="SOLUKA Ödül Kumbarası ekranı: birikim hedefleri" width="585" height="1266" loading="lazy">
+            <figcaption class="i18n-tr">Ödül kumbarası</figcaption>
+            <figcaption class="i18n-en" lang="en">Savings goals</figcaption>
+          </figure>
+        </div>
+        <p class="note-box i18n-tr">SOLUKA tıbbi bir cihaz değildir; hiçbir tıbbi durumu teşhis etmez, tedavi etmez, iyileştirmez veya önlemez. Bilgilendirme ve kişisel takip amaçlıdır.</p>
+        <p class="note-box i18n-en" lang="en">SOLUKA is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It is for information and personal tracking.</p>
+      </section>
+
+      <section id="iletisim" class="section" aria-labelledby="links-heading">
+        <div class="section-head">
+          <h2 id="links-heading" class="section-title i18n-tr">Gizlilik ve iletişim</h2>
+          <h2 class="section-title i18n-en" lang="en">Privacy and contact</h2>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3 class="i18n-tr">Gizlilik politikası</h3>
+            <h3 class="i18n-en" lang="en">Privacy policy</h3>
+            <p class="i18n-tr">SOLUKA'nın verileri nasıl işlediğini, reklam, ödeme ve isteğe bağlı Google Drive yedeği ayrıntılarını okuyun.</p>
+            <p class="i18n-en" lang="en">Read how SOLUKA handles data, including ads, optional support payments, and Google Drive backup.</p>
+            <ul class="link-list">
+              <li><a href="gizlilik.html">Türkçe (gizlilik.html)</a></li>
+              <li><a href="privacy.html" lang="en" hreflang="en">English (privacy.html)</a></li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3 class="i18n-tr">İletişim</h3>
+            <h3 class="i18n-en" lang="en">Contact</h3>
+            <p class="i18n-tr">Sorularınız, geri bildirimleriniz veya destek talepleriniz için bize e-posta gönderebilirsiniz.</p>
+            <p class="i18n-en" lang="en">For questions, feedback, or support inquiries, reach out by email.</p>
+            <ul class="link-list">
+              <li><a href="mailto:ozbaylab@gmail.com">ozbaylab@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>OzbayLab &middot; <a href="mailto:ozbaylab@gmail.com">ozbaylab@gmail.com</a></span>
+        <div class="footer-links">
+          <a href="gizlilik.html">Gizlilik Politikası</a>
+          <a href="privacy.html" lang="en" hreflang="en">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

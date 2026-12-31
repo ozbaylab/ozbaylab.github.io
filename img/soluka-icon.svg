@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="512" height="512" role="img" aria-label="SOLUKA icon">
+  <defs>
+    <!-- Dark Hero Canvas: #133133 → #0D2426 → #08181A -->
+    <radialGradient id="bgCanvas" cx="512" cy="420" r="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#133133"/>
+      <stop offset="56%" stop-color="#0D2426"/>
+      <stop offset="100%" stop-color="#08181A"/>
+    </radialGradient>
+
+    <!-- Soft emerald ambient halo behind sprout -->
+    <radialGradient id="emeraldHalo" cx="512" cy="410" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88E" stop-opacity="0.32"/>
+      <stop offset="46%" stop-color="#14B88E" stop-opacity="0.12"/>
+      <stop offset="78%" stop-color="#0F9D7A" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08181A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle warm grounding glow under filter -->
+    <radialGradient id="filterWarmHalo" cx="352" cy="642" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F08A2C" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08181A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cigarette Filter: cylindrical #FFB454 → #F08A2C → #D4741E -->
+    <linearGradient id="filterTop" x1="32.2" y1="62.8" x2="35.3" y2="70.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB454"/>
+      <stop offset="68%" stop-color="#F49635"/>
+      <stop offset="100%" stop-color="#F08A2C"/>
+    </linearGradient>
+    <linearGradient id="filterBevel" x1="34.2" y1="67.5" x2="35.9" y2="71.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E47F24"/>
+      <stop offset="100%" stop-color="#D4741E"/>
+    </linearGradient>
+    <linearGradient id="filterSheen" x1="28.8" y1="65.2" x2="38.9" y2="61.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Cigarette Paper Halves: crisp #FFFFFF top, #E6EEEC → #CBDAD7 lower bevel -->
+    <linearGradient id="paperTopL" x1="43.8" y1="58.0" x2="46.2" y2="63.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F7FAF9"/>
+      <stop offset="100%" stop-color="#EEF4F2"/>
+    </linearGradient>
+    <linearGradient id="paperBevelL" x1="45.6" y1="62.6" x2="47.2" y2="66.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6EEEC"/>
+      <stop offset="100%" stop-color="#CBDAD7"/>
+    </linearGradient>
+    <linearGradient id="paperTopR" x1="69.5" y1="60.3" x2="66.9" y2="66.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F7FAF9"/>
+      <stop offset="100%" stop-color="#EEF4F2"/>
+    </linearGradient>
+    <linearGradient id="paperBevelR" x1="67.8" y1="64.9" x2="66.2" y2="68.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6EEEC"/>
+      <stop offset="100%" stop-color="#CBDAD7"/>
+    </linearGradient>
+
+    <!-- Filter collar wrap shadow -->
+    <linearGradient id="collarShadow" x1="38.8" y1="63.8" x2="40.6" y2="63.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8FA6A0" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sprout Stem: grounded #0B7D61 → vibrant #0F9D7A -->
+    <linearGradient id="stemGrad" x1="54.0" y1="61.2" x2="54.0" y2="43.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B7D61"/>
+      <stop offset="48%" stop-color="#0F9D7A"/>
+      <stop offset="100%" stop-color="#14B88E"/>
+    </linearGradient>
+
+    <!-- Sprout Leaves: two-tone sunlit #34D399 → #14B88E, deep core #14B88E → #0F9D7A -->
+    <linearGradient id="leaf1Light" x1="53.5" y1="42.5" x2="62.8" y2="29.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88E"/>
+      <stop offset="52%" stop-color="#26C895"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="leaf1Deep" x1="54.6" y1="44.0" x2="64.2" y2="30.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F9D7A"/>
+      <stop offset="100%" stop-color="#14B88E"/>
+    </linearGradient>
+
+    <linearGradient id="leaf2Light" x1="52.0" y1="42.6" x2="48.2" y2="35.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88E"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="leaf2Deep" x1="52.0" y1="42.6" x2="47.6" y2="36.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F9D7A"/>
+      <stop offset="100%" stop-color="#14B88E"/>
+    </linearGradient>
+
+    <linearGradient id="leaf3Light" x1="50.8" y1="49.4" x2="38.8" y2="39.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88E"/>
+      <stop offset="55%" stop-color="#28CA96"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="leaf3Deep" x1="50.8" y1="49.4" x2="39.2" y2="40.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F9D7A"/>
+      <stop offset="100%" stop-color="#14B88E"/>
+    </linearGradient>
+
+    <linearGradient id="leaf4Light" x1="56.6" y1="51.0" x2="68.4" y2="44.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88E"/>
+      <stop offset="58%" stop-color="#28CA96"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="leaf4Deep" x1="56.6" y1="51.0" x2="67.8" y2="45.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F9D7A"/>
+      <stop offset="100%" stop-color="#14B88E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1024" height="1024" fill="url(#bgCanvas)"/>
+  <circle cx="512" cy="410" r="320" fill="url(#emeraldHalo)"/>
+  <circle cx="352" cy="642" r="190" fill="url(#filterWarmHalo)"/>
+  <circle cx="512" cy="512" r="386" fill="none" stroke="#14B88E" stroke-opacity="0.07" stroke-width="2"/>
+
+  <!-- Emblem mapped uniformly from 108x108 safe zone (r <= 30.45 -> r <= 304.5px <= 308px) -->
+  <g transform="translate(512 512) scale(10) translate(-54 -54)">
+    <!-- Soft Grounded Contact Shadows tucked strictly inside r <= 30.4 -->
+    <path d="M 28.60,65.90 L 49.40,57.20 L 52.10,64.20 L 31.10,73.00 C 30.00,73.40 28.70,71.80 28.20,69.80 C 27.90,68.10 28.05,66.20 28.60,65.90 Z" fill="#030A0B" fill-opacity="0.34"/>
+    <path d="M 79.40,65.90 L 58.60,57.20 L 55.90,64.20 L 76.90,73.00 C 78.00,73.40 79.30,71.80 79.80,69.80 C 80.10,68.10 79.95,66.20 79.40,65.90 Z" fill="#030A0B" fill-opacity="0.34"/>
+
+    <!-- Sprout: Unified Graceful Tapered Stem & Branching Petioles -->
+    <path d="M 53.05,60.15 C 53.26,58.05 53.32,56.05 53.35,54.25 C 52.75,52.20 51.75,50.55 50.45,49.65 L 50.95,49.05 C 52.10,49.85 53.05,51.20 53.60,52.95 C 53.60,50.90 53.58,49.00 53.55,47.35 C 53.10,45.55 52.45,44.00 51.75,42.85 L 52.35,42.30 C 53.10,43.45 53.65,44.85 54.05,46.30 C 54.25,45.25 54.48,44.30 54.70,43.55 L 55.25,44.00 C 54.82,46.35 54.62,49.05 54.62,51.75 C 55.20,51.15 55.85,50.65 56.60,50.45 L 57.05,51.25 C 56.00,51.70 55.15,52.45 54.72,53.60 C 54.58,56.05 54.58,58.55 54.60,61.15 Z" fill="url(#stemGrad)"/>
+
+    <!-- Leaf 2: Small Upper-Left Bud Leaf -->
+    <path d="M 52.00,42.60 C 48.20,41.60 47.40,38.40 48.10,35.60 C 51.60,37.00 52.80,39.80 52.00,42.60 Z" fill="url(#leaf2Deep)"/>
+    <path d="M 52.00,42.60 Q 50.40,39.00 48.10,35.60 C 51.60,37.00 52.80,39.80 52.00,42.60 Z" fill="url(#leaf2Light)"/>
+    <path d="M 51.82,42.45 Q 50.25,39.15 48.95,37.05 Q 50.55,39.10 52.10,42.30 Z" fill="#0B7D61" fill-opacity="0.46"/>
+
+    <!-- Leaf 3: Medium Lower-Left Sweeping Leaf -->
+    <path d="M 50.80,49.40 C 48.40,41.40 43.20,39.40 38.60,39.00 C 41.20,43.80 42.80,50.40 50.80,49.40 Z" fill="url(#leaf3Deep)"/>
+    <path d="M 50.80,49.40 C 48.40,41.40 43.20,39.40 38.60,39.00 Q 45.00,43.00 50.80,49.40 Z" fill="url(#leaf3Light)"/>
+    <path d="M 50.45,49.20 Q 45.10,43.45 41.00,40.65 Q 45.40,43.05 50.72,48.85 Z" fill="#0B7D61" fill-opacity="0.46"/>
+
+    <!-- Leaf 4: Medium Lower-Right Sweeping Leaf -->
+    <path d="M 56.60,51.00 C 59.00,44.60 63.80,43.80 68.40,44.80 C 65.20,48.20 62.20,53.40 56.60,51.00 Z" fill="url(#leaf4Deep)"/>
+    <path d="M 56.60,51.00 C 59.00,44.60 63.80,43.80 68.40,44.80 Q 62.20,46.60 56.60,51.00 Z" fill="url(#leaf4Light)"/>
+    <path d="M 56.78,50.90 Q 62.05,47.05 66.20,45.55 Q 62.25,46.55 56.98,50.52 Z" fill="#0B7D61" fill-opacity="0.46"/>
+
+    <!-- Leaf 1: Hero Top-Right Leaf -->
+    <path d="M 54.60,44.00 C 53.00,38.00 56.20,31.60 63.80,29.20 C 63.80,36.60 61.60,43.20 54.60,44.00 Z" fill="url(#leaf1Deep)"/>
+    <path d="M 54.60,44.00 C 53.00,38.00 56.20,31.60 63.80,29.20 Q 57.80,35.80 54.60,44.00 Z" fill="url(#leaf1Light)"/>
+    <path d="M 54.66,43.92 Q 57.58,36.25 61.72,31.32 Q 58.12,36.38 55.14,43.68 Z" fill="#0B7D61" fill-opacity="0.48"/>
+
+    <!-- LEFT CIGARETTE HALF (White Paper + Shaded Bevel) -->
+    <path d="M 38.86,60.10 L 49.20,55.80 L 48.94,58.29 L 51.15,59.43 L 50.52,60.78 L 52.19,63.22 L 41.94,67.48 Q 39.89,64.00 38.86,60.10 Z" fill="url(#paperTopL)"/>
+    <path d="M 40.59,64.90 L 50.52,60.78 L 52.19,63.22 L 41.94,67.48 Q 41.20,66.22 40.59,64.90 Z" fill="url(#paperBevelL)"/>
+    <!-- Crisp inner recessed fracture highlight edge (left) -->
+    <path d="M 49.20,55.80 L 48.94,58.29 L 51.15,59.43 L 50.52,60.78 L 52.19,63.22 L 51.72,63.42 L 50.08,60.96 L 50.68,59.62 L 48.50,58.50 L 48.78,55.98 Z" fill="#CBDAD7" fill-opacity="0.32"/>
+
+    <!-- Subtle collar wrap shadow on white paper -->
+    <path d="M 38.86,60.10 L 39.56,59.81 Q 40.59,63.71 42.64,67.19 L 41.94,67.48 Q 39.89,64.00 38.86,60.10 Z" fill="url(#collarShadow)"/>
+
+    <!-- LEFT CIGARETTE FILTER (SOLUKA Amber Cylindrical Barrel + Bevel) -->
+    <path d="M 27.78,64.72 L 38.86,60.10 Q 39.89,64.00 41.94,67.48 L 30.86,72.10 C 29.94,72.48 28.51,71.14 27.66,69.10 C 26.81,67.06 26.86,65.10 27.78,64.72 Z" fill="url(#filterTop)"/>
+    <path d="M 28.23,70.23 L 40.59,64.90 Q 41.20,66.22 41.94,67.48 L 30.86,72.10 C 30.12,72.40 29.06,71.61 28.23,70.23 Z" fill="url(#filterBevel)"/>
+    <!-- Delicate upper cylindrical highlight sheen on filter -->
+    <path d="M 28.80,65.25 L 38.55,61.18 Q 38.80,61.72 38.90,62.08 L 29.15,66.15 Q 28.70,65.85 28.80,65.25 Z" fill="url(#filterSheen)"/>
+    <!-- Crisp sunlit rim line right next to collar on filter edge -->
+    <path d="M 38.66,60.18 L 38.86,60.10 Q 39.89,64.00 41.94,67.48 L 41.72,67.57 Q 39.68,64.09 38.66,60.18 Z" fill="#FFD394" fill-opacity="0.36"/>
+
+    <!-- RIGHT CIGARETTE HALF (White Paper + Shaded Bevel) -->
+    <path d="M 80.22,64.72 C 81.14,65.10 81.19,67.06 80.34,69.10 C 79.49,71.14 78.06,72.48 77.14,72.10 L 55.91,63.26 L 56.91,62.27 L 57.07,60.60 L 58.38,59.53 L 57.71,57.51 L 58.80,55.80 Z" fill="url(#paperTopR)"/>
+    <path d="M 57.07,60.60 L 79.77,70.23 C 78.94,71.61 77.88,72.40 77.14,72.10 L 55.91,63.26 L 56.91,62.27 L 57.07,60.60 Z" fill="url(#paperBevelR)"/>
+    <!-- Crisp inner recessed fracture highlight edge (right) -->
+    <path d="M 58.80,55.80 L 59.22,55.98 L 58.14,57.68 L 58.80,59.68 L 57.48,60.77 L 57.33,62.42 L 56.34,63.44 L 55.91,63.26 L 56.91,62.27 L 57.07,60.60 L 58.38,59.53 L 57.71,57.51 Z" fill="#CBDAD7" fill-opacity="0.32"/>
+  </g>
+</svg>
